@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    background-color: #1f2937;
+    color: white;
+    padding: 20px 10%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h3 {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 100px 0;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #e5e7eb;
+    margin-bottom: 15px;
+}
+
+.hero img {
+    width: 45%;
+    height: 250px;
+    object-fit: cover;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* INFORMATION */
+
+.information {
+    text-align: center;
+    padding: 50px 10% 100px;
+}
+
+.information h2 {
+    font-size: 36px;
+    color: #1f2937;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    width: 170px;
+}
+
+.card img {
+    width: 170px;
+    height: 170px;
+    border: 4px solid #3882f6;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.card p {
+    color: #4b5563;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* QUOTE */
+
+.quote {
+    background-color: #e5e7eb;
+    padding: 100px 20%;
+}
+
+.quote blockquote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    color: #1f2937;
+}
+
+.author {
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background-color: #3882f6;
+    color: white;
+    margin: 100px 10%;
+    padding: 50px 100px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta h3 {
+    font-size: 24px;
+}
+
+.cta p {
+    color: #e5e7eb;
+}
+
+.cta button {
+    border: 2px solid white;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 35px;
+}
